@@ -1,0 +1,2 @@
+D:\OOP_lab\Lab6_7\x64\Debug\Lab6_7.exe.lastcodeanalysissucceeded
+D:\OOP_lab\Lab6_7\Lab6_7\x64\Debug\NativeCodeAnalysis.read.1.tlog

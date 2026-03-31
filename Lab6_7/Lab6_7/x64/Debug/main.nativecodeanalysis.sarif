@@ -1,0 +1,75 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "MSVC Code Analysis",
+          "version": "14.50.35727.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///d:/oop_lab/lab6_7/lab6_7/main.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "e8bd37bc28d2257bde54bfe986910a22da856ae6db445b1d2c735360028cb612"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///d:/oop_lab/lab6_7/lab6_7/tests.h"
+          },
+          "hashes": {
+            "sha-256": "4b5eef840fcaf6df43518679224d9229b607d5439e1e99f8101c28556689124b"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///d:/oop_lab/lab6_7/lab6_7/console.h"
+          },
+          "hashes": {
+            "sha-256": "75d9562daf1c2f53596df83ff7bf731d3d8d55976638620ead0bbb9a6f4a1029"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///d:/oop_lab/lab6_7/lab6_7/service.h"
+          },
+          "hashes": {
+            "sha-256": "06fb0a700cb8879945188d45d71754388767503b212e1ac194c9e3f501bb4257"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///d:/oop_lab/lab6_7/lab6_7/repository.h"
+          },
+          "hashes": {
+            "sha-256": "5cbbf1bc92776c131142ec0a4697a62fca535c4f0494c9101abf5a5930fd2668"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///d:/oop_lab/lab6_7/lab6_7/domain.h"
+          },
+          "hashes": {
+            "sha-256": "2828ec801a9def3a1b6226fe658c9f1db24db11169f75fa47f383972320ff3af"
+          }
+        }
+      ]
+    }
+  ]
+}
